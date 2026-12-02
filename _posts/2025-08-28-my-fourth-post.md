@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Can Machine Learning Help Make Better Trading Decisions?"
-date: 2026-11-28
+date: 2025-08-28
 author: "Cheng Qu"
 categories: [blog]
 tags: [ML]
